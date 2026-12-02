@@ -87,19 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
     link.addEventListener('click', closeMobileNav);
   });
 
-  // 2. Sticky Header Elevation
-  const header = document.querySelector('.site-header');
-  if (header) {
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 30) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    }, { passive: true });
-  }
-
-  // 3. FAQ Accordion
+  // 2. FAQ Accordion
   const faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach(item => {
     const question = item.querySelector('.faq-question');
